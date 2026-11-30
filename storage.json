@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-11-25T10:58:23.091956",
-  "total_cars": 233,
+  "last_scraped": "2026-11-30T22:46:10.954773",
+  "total_cars": 234,
   "nissan_count": 74,
-  "kia_count": 159,
+  "kia_count": 160,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1867,6 +1867,14 @@
       "link": "https://kia.bg/bg/used-cars/520/kia-sportage-1-6-t-gdi-2wd-comfort-garancija",
       "source": "kia",
       "scraped_date": "2026-11-25T10:58:15.422581"
+    },
+    {
+      "id": "/bg/used-cars/508/kia-sportage-1-6-crdi-mhev-gt-line-4x4",
+      "title": "Kia Sportage 1.6 CRDI MHEV  GT-line  4x4",
+      "price": "Цена 24990 € с ДДС",
+      "link": "https://kia.bg/bg/used-cars/508/kia-sportage-1-6-crdi-mhev-gt-line-4x4",
+      "source": "kia",
+      "scraped_date": "2026-11-30T22:46:05.321700"
     }
   ]
 }
