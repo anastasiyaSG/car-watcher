@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-11-30T22:46:10.954773",
-  "total_cars": 234,
+  "last_scraped": "2026-12-02T09:12:42.357856",
+  "total_cars": 235,
   "nissan_count": 74,
-  "kia_count": 160,
+  "kia_count": 161,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1875,6 +1875,14 @@
       "link": "https://kia.bg/bg/used-cars/508/kia-sportage-1-6-crdi-mhev-gt-line-4x4",
       "source": "kia",
       "scraped_date": "2026-11-30T22:46:05.321700"
+    },
+    {
+      "id": "/bg/used-cars/635/dacia-sandero-stepway-1-0-lpg-garancija",
+      "title": "Dacia Sandero Stepway 1.0 LPG Гаранция",
+      "price": "Цена 11990 € не се начислява ДДС",
+      "link": "https://kia.bg/bg/used-cars/635/dacia-sandero-stepway-1-0-lpg-garancija",
+      "source": "kia",
+      "scraped_date": "2026-12-02T09:12:26.974565"
     }
   ]
 }
