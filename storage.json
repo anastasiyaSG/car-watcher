@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-12-02T09:12:42.357856",
-  "total_cars": 235,
+  "last_scraped": "2026-12-04T07:27:38.950532",
+  "total_cars": 237,
   "nissan_count": 74,
-  "kia_count": 161,
+  "kia_count": 163,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1883,6 +1883,22 @@
       "link": "https://kia.bg/bg/used-cars/635/dacia-sandero-stepway-1-0-lpg-garancija",
       "source": "kia",
       "scraped_date": "2026-12-02T09:12:26.974565"
+    },
+    {
+      "id": "/bg/used-cars/636/renault-megane-1-3-tce",
+      "title": "Renault Megane 1.3 Tce",
+      "price": "Цена 9990 € не се начислява ДДС",
+      "link": "https://kia.bg/bg/used-cars/636/renault-megane-1-3-tce",
+      "source": "kia",
+      "scraped_date": "2026-12-04T07:27:20.751224"
+    },
+    {
+      "id": "/bg/used-cars/318/kia-sorento-ex-2-2-crdi-4x4",
+      "title": "Kia Sorento EX 2.2 crdi 4x4",
+      "price": "Цена 31990 € с ДДС",
+      "link": "https://kia.bg/bg/used-cars/318/kia-sorento-ex-2-2-crdi-4x4",
+      "source": "kia",
+      "scraped_date": "2026-12-04T07:27:35.984673"
     }
   ]
 }
