@@ -1,7 +1,7 @@
 {
-  "last_scraped": "2026-12-04T16:13:37.574434",
-  "total_cars": 238,
-  "nissan_count": 74,
+  "last_scraped": "2026-12-07T10:03:49.969184",
+  "total_cars": 239,
+  "nissan_count": 75,
   "kia_count": 164,
   "cars": [
     {
@@ -1907,6 +1907,14 @@
       "link": "https://kia.bg/bg/used-cars/212/kia-ceed-1-4-t-gdi-ex-garancija",
       "source": "kia",
       "scraped_date": "2026-12-04T16:13:24.611866"
+    },
+    {
+      "id": "https://www.omnicar.nissan.bg/catalog/513-nissan-qashqai",
+      "title": "Nissan Qashqai 1.3 DIG-T N-Connecta A/T #66",
+      "price": "€ 28 290,00",
+      "link": "https://www.omnicar.nissan.bg/catalog/513-nissan-qashqai",
+      "source": "nissan",
+      "scraped_date": "2026-12-07T10:03:31.886627"
     }
   ]
 }
