@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-12-07T10:03:49.969184",
-  "total_cars": 239,
+  "last_scraped": "2026-12-08T21:09:26.146714",
+  "total_cars": 240,
   "nissan_count": 75,
-  "kia_count": 164,
+  "kia_count": 165,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1915,6 +1915,14 @@
       "link": "https://www.omnicar.nissan.bg/catalog/513-nissan-qashqai",
       "source": "nissan",
       "scraped_date": "2026-12-07T10:03:31.886627"
+    },
+    {
+      "id": "/bg/used-cars/178/kia-sportage-2-0-crdi-4x4-ex",
+      "title": "Kia Sportage 2.0 crdi  4X4 EX",
+      "price": "Цена 12500 € не се начислява ДДС",
+      "link": "https://kia.bg/bg/used-cars/178/kia-sportage-2-0-crdi-4x4-ex",
+      "source": "kia",
+      "scraped_date": "2026-12-08T21:09:10.773536"
     }
   ]
 }
