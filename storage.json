@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-12-08T21:09:26.146714",
-  "total_cars": 240,
+  "last_scraped": "2026-12-09T19:55:32.488724",
+  "total_cars": 242,
   "nissan_count": 75,
-  "kia_count": 165,
+  "kia_count": 167,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1923,6 +1923,22 @@
       "link": "https://kia.bg/bg/used-cars/178/kia-sportage-2-0-crdi-4x4-ex",
       "source": "kia",
       "scraped_date": "2026-12-08T21:09:10.773536"
+    },
+    {
+      "id": "/bg/used-cars/195/kia-ceed-1-5-t-gdi-ex-garancija",
+      "title": "Kia Ceed 1.5 T-gdi EX Гаранция",
+      "price": "Цена 14990 € с ДДС",
+      "link": "https://kia.bg/bg/used-cars/195/kia-ceed-1-5-t-gdi-ex-garancija",
+      "source": "kia",
+      "scraped_date": "2026-12-09T19:55:19.487435"
+    },
+    {
+      "id": "/bg/used-cars/637/kia-xceed-1-5-t-gdi-gt-line-garancija",
+      "title": "Kia Xceed 1.5 T-gdi GT-line Гаранция",
+      "price": "Цена 27990 € с ДДС",
+      "link": "https://kia.bg/bg/used-cars/637/kia-xceed-1-5-t-gdi-gt-line-garancija",
+      "source": "kia",
+      "scraped_date": "2026-12-09T19:55:27.281521"
     }
   ]
 }
