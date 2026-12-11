@@ -1,7 +1,7 @@
 {
-  "last_scraped": "2026-12-09T19:55:32.488724",
-  "total_cars": 242,
-  "nissan_count": 75,
+  "last_scraped": "2026-12-11T18:26:54.471048",
+  "total_cars": 243,
+  "nissan_count": 76,
   "kia_count": 167,
   "cars": [
     {
@@ -1939,6 +1939,14 @@
       "link": "https://kia.bg/bg/used-cars/637/kia-xceed-1-5-t-gdi-gt-line-garancija",
       "source": "kia",
       "scraped_date": "2026-12-09T19:55:27.281521"
+    },
+    {
+      "id": "https://www.omnicar.nissan.bg/catalog/514-nissan-xtrail",
+      "title": "Nissan X-Trail 2.0 dCi Tekna 4x4 #67",
+      "price": "€ 18 290,00",
+      "link": "https://www.omnicar.nissan.bg/catalog/514-nissan-xtrail",
+      "source": "nissan",
+      "scraped_date": "2026-12-11T18:26:36.307649"
     }
   ]
 }
