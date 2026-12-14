@@ -1,7 +1,7 @@
 {
-  "last_scraped": "2026-12-11T18:26:54.471048",
-  "total_cars": 243,
-  "nissan_count": 76,
+  "last_scraped": "2026-12-14T23:52:21.303407",
+  "total_cars": 245,
+  "nissan_count": 78,
   "kia_count": 167,
   "cars": [
     {
@@ -1947,6 +1947,22 @@
       "link": "https://www.omnicar.nissan.bg/catalog/514-nissan-xtrail",
       "source": "nissan",
       "scraped_date": "2026-12-11T18:26:36.307649"
+    },
+    {
+      "id": "https://www.omnicar.nissan.bg/catalog/516-nissan-qashqai",
+      "title": "Nissan Qashqai E-Power Tekna Plus",
+      "price": "€ 25 890,00",
+      "link": "https://www.omnicar.nissan.bg/catalog/516-nissan-qashqai",
+      "source": "nissan",
+      "scraped_date": "2026-12-14T23:52:02.656336"
+    },
+    {
+      "id": "https://www.omnicar.nissan.bg/catalog/515-nissan-ariya",
+      "title": "Nissan Ariya 87kwh Evolve #68",
+      "price": "€ 38 990,00",
+      "link": "https://www.omnicar.nissan.bg/catalog/515-nissan-ariya",
+      "source": "nissan",
+      "scraped_date": "2026-12-14T23:52:02.671256"
     }
   ]
 }
