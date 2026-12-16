@@ -1,8 +1,8 @@
 {
-  "last_scraped": "2026-12-14T23:52:21.303407",
-  "total_cars": 245,
+  "last_scraped": "2026-12-16T19:01:30.476341",
+  "total_cars": 247,
   "nissan_count": 78,
-  "kia_count": 167,
+  "kia_count": 169,
   "cars": [
     {
       "id": "https://www.omnicar.nissan.bg/catalog/463-nissan-xtrail",
@@ -1963,6 +1963,22 @@
       "link": "https://www.omnicar.nissan.bg/catalog/515-nissan-ariya",
       "source": "nissan",
       "scraped_date": "2026-12-14T23:52:02.671256"
+    },
+    {
+      "id": "/bg/used-cars/638/kia-proceed-1-5-t-gdi-sx-garancija",
+      "title": "Kia Proceed 1.5 T-gdi SX Гаранция",
+      "price": "Цена 17990 € не се начислява ДДС",
+      "link": "https://kia.bg/bg/used-cars/638/kia-proceed-1-5-t-gdi-sx-garancija",
+      "source": "kia",
+      "scraped_date": "2026-12-16T19:01:18.714385"
+    },
+    {
+      "id": "/bg/used-cars/639/subaru-uncharted-fwd-long-range",
+      "title": "Subaru Uncharted FWD  / Long Range",
+      "price": "Цена 43490 € с ДДС",
+      "link": "https://kia.bg/bg/used-cars/639/subaru-uncharted-fwd-long-range",
+      "source": "kia",
+      "scraped_date": "2026-12-16T19:01:27.653459"
     }
   ]
 }
